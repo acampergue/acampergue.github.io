@@ -50,7 +50,7 @@ Languages: French (native), English (fluent), German (fluent)
 * Installed and configured Renovate Bot for both GitLab and Bitbucket with shared org-wide presets, including localized German commit messages, to keep project dependencies up to date automatically.
 * Automated changelog generation by introducing Conventional Commits and defining a tailored git-cliff configuration to publish release notes directly in GitLab.
 * Enabled Testcontainers-based database integration tests in Kubernetes CI runners without Docker-in-Docker (kubedock).
-* Built internal developer tooling: a Python CLI unifying GitLab, Bitbucket, Jira, and Tempo workflows, and a team plugin marketplace of shared AI (Claude Code) skills for commit, merge request, and upgrade workflows.
+* Built internal developer tooling with AI-assisted engineering (Claude Code): a Python CLI unifying GitLab, Bitbucket, Jira, Tempo, Jenkins, and Confluence workflows, plus a team plugin marketplace of shared AI skills for commit, merge request, and upgrade workflows. Over 2026, merged changes per working day rose about 3.5x and closed tickets about 4x compared with the previous 15 months.
 * Supported multiple teams with GitLab onboarding, migrations from Bitbucket/Jenkins to GitLab, Kubernetes and Helm packaging, and day-to-day enablement and training.
 
 ## 2020-2024 - Senior SRE / DevOps Engineer - _Camptocamp (Munich)_
